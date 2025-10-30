@@ -1,0 +1,8 @@
+CREATE TABLE Users (
+    UserID INT PRIMARY KEY,
+    LoginOrEmail VARCHAR(100) NOT NULL UNIQUE,
+    PasswordHash VARCHAR(255) NOT NULL,
+    RegistrationDate DATETIME DEFAULT CURRENT_TIMESTAMP,
+    IsActive BIT DEFAULT 1,  
+    RememberMe BIT DEFAULT 0 
+);
